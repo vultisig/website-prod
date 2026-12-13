@@ -27,7 +27,7 @@ export const channels = {
     label: "macOS",
   },
   "macos-github": {
-    href: "https://github.com/vultisig/vultisig-ios/releases/tag/v1.51.81",
+    href: "https://github.com/vultisig/vultisig-ios/releases/tag/v1.52.83",
     platform: "macos github",
     icon: "/v5/download-macos.webp",
     iconWidth: 54,
@@ -55,7 +55,7 @@ export const channels = {
     label: "Linux",
   },
   "android-github": {
-    href: "https://github.com/vultisig/vultisig-android/releases/tag/v1.0.125",
+    href: "https://github.com/vultisig/vultisig-android/releases/tag/v1.0.126",
     platform: "android github",
     icon: "/v5/download-android-apk.svg",
     iconWidth: 45,

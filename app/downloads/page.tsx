@@ -7,7 +7,7 @@ import { resolveTab } from "./tabs"
 const hashes = [
   {
     os: "ios",
-    hash: "sha256:243a4f90247b2006f45ef06779408ee12a7d5b14812d04e2a29d3fd2c743e600",
+    hash: "sha256:12758d8e74350e50deef25ee46e0f82ace019e8dbf7c386b9c9440dbd4b6e9c7",
   },
   {
     os: "linux",
@@ -15,7 +15,7 @@ const hashes = [
   },
   {
     os: "android",
-    hash: "sha256:216a7205a1de9cb40da670584b6816a10600a6a45dba451afc5d33082871434d",
+    hash: "sha256:54f6c62ba43778c7a56316331c0a6e145acde8069a8cafe29772605b65e9de2c",
   },
   {
     os: "windows",
